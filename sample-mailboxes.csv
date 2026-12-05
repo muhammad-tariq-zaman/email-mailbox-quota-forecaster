@@ -1,0 +1,7 @@
+mailbox,quota_mb,used_mb,growth_mb_per_day
+support@company.local,51200,48640,320
+sales@company.local,25600,23040,64
+info@company.local,10240,5120,0
+hr@company.local,51200,10240,128
+finance@company.local,20480,20480,50
+admin@company.local,10240,3000,10
